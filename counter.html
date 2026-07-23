@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hero Realms Health Counter</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="alternate icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="counter.css" />
+</head>
+<body>
+
+<h1>Hero Realms</h1>
+
+<!-- ── SETUP ── -->
+<div id="setup">
+  <div class="setup-group">
+    <label>Number of players</label>
+    <div class="count-row" id="count-row">
+      <button class="count-btn" data-n="2">2</button>
+      <button class="count-btn" data-n="3">3</button>
+      <button class="count-btn" data-n="4">4</button>
+      <button class="count-btn" data-n="5">5</button>
+      <button class="count-btn" data-n="6">6</button>
+    </div>
+  </div>
+  <div class="setup-group">
+    <label>Default starting health (used when no class is selected)</label>
+    <input type="number" id="start-health" value="50" min="1" max="999" />
+  </div>
+  <div class="setup-group">
+    <label>Players</label>
+    <div id="player-names"></div>
+  </div>
+  <button id="start-btn">Begin the Battle</button>
+</div>
+
+<!-- ── GAME ── -->
+<div id="game">
+  <div class="game-header">
+    <button id="reset-btn">New Game</button>
+  </div>
+  <div id="players-grid"></div>
+  <div class="shortcuts-hint">
+    <span>Tab: change player</span>
+    <span>↑ / ↓: ±1</span>
+    <span>⇧↑ / ⇧↓: ±5</span>
+    <span>Enter: validate</span>
+    <span>Esc: cancel</span>
+  </div>
+</div>
+
+<script type="module" src="counter.js"></script>
+</body>
+</html>
